@@ -1,0 +1,3 @@
+[submodule "external/cimguizmo"]
+	path = external/cimguizmo
+	url = https://github.com/cimgui/cimguizmo
